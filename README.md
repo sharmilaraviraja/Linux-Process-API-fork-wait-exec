@@ -25,8 +25,7 @@ Test the C Program for the desired output.
 
 ## C Program to create new process using Linux API system calls fork() and getpid() , getppid() and to print process ID and parent Process ID using Linux API system calls
 ```
-Program:
-
+# PROGRAM:
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
@@ -45,8 +44,9 @@ int main() {
 }
 ```
 ## OUTPUT:
+<img width="611" height="246" alt="image" src="https://github.com/user-attachments/assets/e5dd6b7e-59b2-48fd-826e-c0c68d078e7c" />
 
-![Alt text](image-2.png)
+
 ## C Program to execute Linux system commands using Linux API system calls exec() , exit() , wait() family
 ```
 
@@ -94,8 +94,9 @@ int main() {
 ```
 
 ## OUTPUT:
+<img width="682" height="572" alt="image" src="https://github.com/user-attachments/assets/f328789b-31ac-4842-9145-6b429909ded0" />
 
-![Alt text](image-3.png)
+
 # RESULT:
 The programs are executed successfully.
 
